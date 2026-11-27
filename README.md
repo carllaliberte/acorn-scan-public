@@ -9,3 +9,8 @@ Cinq contrôles préliminaires du HTML public fourni, directement dans le naviga
 [Try ACORN SCAN](https://acornglobal.ai/demo-audit-web) · [English version](https://acornglobal.ai/demo-audit-web?lang=en) · [Free tools](https://acornglobal.ai/free-check)
 
 ACORN GLOBAL — https://acornglobal.ai
+
+## For partners and developers / Pour les partenaires et développeurs
+
+- [Integration guide / Guide d’intégration](INTEGRATION.md)
+- [MCP discovery manifest / Manifeste MCP](server.json) — registry publication pending / inscription au registre en attente.
