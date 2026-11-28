@@ -26,6 +26,13 @@ FR : ouvrez les personnalisations du chat, ajoutez un serveur MCP HTTP, saisisse
 
 FR : fusionnez uniquement l'entrée ACORN dans la configuration existante, sans écraser les autres serveurs. Les exemples sont documentés, pas installés chez des clients. Aucun secret n'est inclus. Les appels de modèles peuvent être facturés par leur fournisseur.
 
+## Claude Code and Gemini CLI / Claude Code et Gemini CLI
+
+- Claude Code: `claude mcp add --transport http acorn-global https://acornglobal.ai/_api/mcp`. See [configuration example](examples/claude-code/mcp.json) and [official docs](https://code.claude.com/docs/en/mcp).
+- Gemini CLI: merge [settings.json example](examples/gemini/settings.json) into existing settings. Uses Streamable HTTP, trust=false and three allowlisted public commercial tools. [Official docs](https://google-gemini.github.io/gemini-cli/docs/tools/mcp-server.html).
+
+FR : ne remplacez pas vos configurations existantes. Examinez les approbations. Aucun appel de modèle facturable ni installation client n'a été effectué pendant cette publication.
+
 ## Read-only examples / Exemples en lecture seule
 
 - Find a beginner-friendly AI kit costing at most 5 USD. Explain the actual included materials and language before showing any purchase link.
