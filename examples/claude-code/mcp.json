@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "acorn-global": {
+      "type": "http",
+      "url": "https://acornglobal.ai/_api/mcp"
+    }
+  }
+}
