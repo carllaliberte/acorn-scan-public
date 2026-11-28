@@ -1,5 +1,7 @@
 # ACORN SCAN — Free local HTML checks / Contrôles HTML locaux gratuits
 
+**[Open the free tool / Ouvrir l’outil gratuit](https://carllaliberte.github.io/acorn-scan-public/)** · [English](https://carllaliberte.github.io/acorn-scan-public/acorn-scan-en.html) · [Français](https://carllaliberte.github.io/acorn-scan-public/acorn-scan-fr.html)
+
 Five preliminary checks on pasted public HTML, locally in the browser. No remote scan, account or payment. Not a security audit or certification.
 
 Cinq contrôles préliminaires du HTML public fourni, directement dans le navigateur. Aucun scan distant, compte ou paiement. Ni audit de sécurité ni certification.
