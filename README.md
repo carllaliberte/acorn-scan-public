@@ -21,3 +21,4 @@ ACORN GLOBAL — https://acornglobal.ai
 MCP registry publication is not a security certification or endorsement. The former domain-namespace candidate `server.json` is retained only for historical reference; do not publish it as a duplicate.
 
 - [Agent commerce examples / Exemples de commerce agentique](AGENT-COMMERCE.md) — observed read-only calls and buyer safeguards.
+- [Glama MCP connector / Connecteur MCP Glama](https://glama.ai/mcp/connectors/io.github.carllaliberte/acorn-global) — public listing independently retrieved; directory listing is not a certification or recommendation.
