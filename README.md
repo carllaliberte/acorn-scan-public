@@ -13,4 +13,9 @@ ACORN GLOBAL — https://acornglobal.ai
 ## For partners and developers / Pour les partenaires et développeurs
 
 - [Integration guide / Guide d’intégration](INTEGRATION.md)
-- [MCP discovery manifest / Manifeste MCP](server.json) — registry publication pending / inscription au registre en attente.
+- [Official MCP Registry record / Fiche officielle MCP](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.carllaliberte%2Facorn-global/versions/1.7.0) — active, v1.7.0.
+- [Published MCP manifest / Manifeste publié](server.github.json)
+- Registry identifier: `io.github.carllaliberte/acorn-global`.
+- Public Streamable HTTP endpoint: `https://acornglobal.ai/_api/mcp`.
+
+MCP registry publication is not a security certification or endorsement. The former domain-namespace candidate `server.json` is retained only for historical reference; do not publish it as a duplicate.
