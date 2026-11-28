@@ -14,6 +14,10 @@ Official documentation: https://code.visualstudio.com/docs/agent-customization/m
 
 FR : ouvrez les personnalisations du chat, ajoutez un serveur MCP HTTP, saisissez l'adresse ci-dessus et le nom `acorn-global`. Choisissez votre configuration personnelle et examinez les permissions. Les menus peuvent varier selon la version.
 
+### Manual configuration / Configuration manuelle
+
+[Download or inspect the example mcp.json](examples/vscode/mcp.json). Merge the `acorn-global` server entry into your existing VS Code MCP configuration; do not overwrite other servers. Review trust prompts. This example contains no credentials and has not been installed in a real VS Code client during this operation.
+
 ## Read-only examples / Exemples en lecture seule
 
 - Find a beginner-friendly AI kit costing at most 5 USD. Explain the actual included materials and language before showing any purchase link.
