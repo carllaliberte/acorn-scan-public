@@ -16,6 +16,16 @@ Cinq contrôles préliminaires du HTML public fourni, directement dans le naviga
 
 ACORN GLOBAL — https://acornglobal.ai
 
+## Start with a real task / Commencez par un besoin concret
+
+| Need / Besoin | Start free / Commencer gratuitement |
+| --- | --- |
+| First AI experiment / Premier essai IA | [AI FIRST STEP](https://carllaliberte.github.io/acorn-scan-public/ai-first-step.html) |
+| Website problem / Problème de site | [WEB RESCUE](https://carllaliberte.github.io/acorn-scan-public/web-rescue.html) |
+| Compare public offers in an AI assistant / Comparer les offres dans un assistant IA | [MCP connection guide — seven configuration examples](CONNECT.md) |
+
+Optional next step: [AI Kickstart / Déclic IA — 5 USD](https://acornglobal.ai/kits/acorn-digital-ai-action-15min?utm_source=github&utm_medium=referral&utm_campaign=acorn_gravity&utm_content=readme_kit). Review language, materials and final tax-inclusive price before payment. Free tools do not require a purchase.
+
 ## For partners and developers / Pour les partenaires et développeurs
 
 - [Integration guide / Guide d’intégration](INTEGRATION.md)
@@ -31,5 +41,5 @@ MCP registry publication is not a security certification or endorsement. The for
 
 ## Connect from your AI tools / Connexion depuis vos outils IA
 
-- [MCP onboarding for VS Code / Guide MCP pour VS Code](CONNECT.md)
+- [Multi-client MCP onboarding / Guide MCP multiclient](CONNECT.md)
 - [Existing public Hugging Face Space / Space public existant](https://huggingface.co/spaces/Carllaliberte/acorn-global-open-intelligence)
