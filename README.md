@@ -28,3 +28,8 @@ MCP registry publication is not a security certification or endorsement. The for
 
 - [Agent commerce examples / Exemples de commerce agentique](AGENT-COMMERCE.md) — observed read-only calls and buyer safeguards.
 - [Glama MCP connector / Connecteur MCP Glama](https://glama.ai/mcp/connectors/io.github.carllaliberte/acorn-global) — public listing independently retrieved; directory listing is not a certification or recommendation.
+
+## Connect from your AI tools / Connexion depuis vos outils IA
+
+- [MCP onboarding for VS Code / Guide MCP pour VS Code](CONNECT.md)
+- [Existing public Hugging Face Space / Space public existant](https://huggingface.co/spaces/Carllaliberte/acorn-global-open-intelligence)
