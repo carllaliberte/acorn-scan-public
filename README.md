@@ -2,6 +2,8 @@
 
 **[Open the free tool / Ouvrir l’outil gratuit](https://carllaliberte.github.io/acorn-scan-public/)** · [English](https://carllaliberte.github.io/acorn-scan-public/acorn-scan-en.html) · [Français](https://carllaliberte.github.io/acorn-scan-public/acorn-scan-fr.html)
 
+[AI FIRST STEP / PREMIER PAS IA](https://carllaliberte.github.io/acorn-scan-public/ai-first-step.html) — choose one small, reviewable AI experiment in three questions, locally, without signup.
+
 Five preliminary checks on pasted public HTML, locally in the browser. No remote scan, account or payment. Not a security audit or certification.
 
 Cinq contrôles préliminaires du HTML public fourni, directement dans le navigateur. Aucun scan distant, compte ou paiement. Ni audit de sécurité ni certification.
