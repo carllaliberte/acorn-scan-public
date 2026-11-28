@@ -1,0 +1,11 @@
+{
+  "type": "mcp",
+  "server_label": "acorn_global",
+  "server_url": "https://acornglobal.ai/_api/mcp",
+  "require_approval": "always",
+  "allowed_tools": [
+    "acorn_public_catalog",
+    "acorn_recommend_offers",
+    "acorn_buyer_guide"
+  ]
+}
