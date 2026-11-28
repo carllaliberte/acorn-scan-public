@@ -25,8 +25,16 @@ Keep the site's existing security policy intact. Use a dedicated page if inline 
 
 Public Streamable HTTP endpoint: https://acornglobal.ai/_api/mcp
 
-The [candidate manifest](server.json) describes the existing public server, version 1.7.0. A compatible MCP client can connect directly if its client configuration permits remote servers. No administrative authorization or payment capability is granted. The official registry has validated the manifest format; this does not mean the server is listed. Publication remains pending namespace authentication.
+The [published manifest](server.github.json) is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.carllaliberte%2Facorn-global/versions/1.7.0) as `io.github.carllaliberte/acorn-global`, version 1.7.0. The published record was independently retrieved with HTTP 200 and active status. The earlier domain-namespace candidate is not registered.
 
-Le manifeste candidat décrit le serveur public existant. Un client MCP compatible peut se connecter directement si sa configuration autorise les serveurs distants. Aucun accès administratif ni capacité de paiement n'est accordé. La validation du format ne constitue pas une inscription au registre officiel.
+Le [manifeste publié](server.github.json) est inscrit au registre officiel, version 1.7.0. Un client MCP compatible avec Streamable HTTP peut utiliser directement l'URL ci-dessus, sans clé ACORN. La présence au registre ne constitue ni certification ni recommandation. Aucun accès administratif ou moyen de paiement n'est fourni par le connecteur.
+
+### Example requests / Exemples de requêtes
+
+- Find an existing AI or website service for my project; show the public price and scope.
+- Compare available digital kits and identify the relevant official purchase page.
+- Trouver un outil gratuit pour évaluer mon projet Web ou IA.
+
+The connector discovers public offers; it does not execute a purchase, collect card data or guarantee delivery. Verify any commercial terms on the official website before proceeding.
 
 [Documentation](https://acornglobal.ai/dev) · [Free tools / Outils gratuits](https://acornglobal.ai/free-check) · [ACORN GLOBAL](https://acornglobal.ai)
