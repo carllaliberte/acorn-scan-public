@@ -1,0 +1,33 @@
+name: Publish ACORN public discovery metadata once
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-mcp-once.yml'
+permissions: {}
+jobs:
+  publish:
+    if: github.repository == 'carllaliberte/acorn-scan-public'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - name: Verify public manifest and official publisher
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --max-time 30 https://raw.githubusercontent.com/carllaliberte/acorn-scan-public/1ef080a45361e346d92113a704ee1366126d9a2c/server.github.json -o server.json
+          echo '596e35fae958cef5a3703a0b0939a1ffc7671c32ad537276e9f7f69c55597f2c  server.json' | sha256sum -c
+          curl -fsSL --max-time 60 https://github.com/modelcontextprotocol/registry/releases/download/v1.8.21/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo 'ca2e5b24e8fc2718be4bb58ab086b39b7d60c79840c24b2057bc3f36d6ab2a59  publisher.tar.gz' | sha256sum -c
+          tar -xzf publisher.tar.gz mcp-publisher
+          chmod +x mcp-publisher
+          curl -fsSL --max-time 15 -H 'Content-Type: application/json' --data-binary @server.json https://registry.modelcontextprotocol.io/v0.1/validate | jq -e '.valid == true'
+      - name: Authenticate with GitHub OIDC and publish metadata
+        shell: bash
+        run: |
+          set -euo pipefail
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish
