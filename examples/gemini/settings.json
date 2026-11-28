@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "acorn-global": {
+      "httpUrl": "https://acornglobal.ai/_api/mcp",
+      "trust": false,
+      "includeTools": [
+        "acorn_public_catalog",
+        "acorn_recommend_offers",
+        "acorn_buyer_guide"
+      ]
+    }
+  }
+}
