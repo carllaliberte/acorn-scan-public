@@ -18,6 +18,14 @@ FR : ouvrez les personnalisations du chat, ajoutez un serveur MCP HTTP, saisisse
 
 [Download or inspect the example mcp.json](examples/vscode/mcp.json). Merge the `acorn-global` server entry into your existing VS Code MCP configuration; do not overwrite other servers. Review trust prompts. This example contains no credentials and has not been installed in a real VS Code client during this operation.
 
+## Additional clients / Autres clients
+
+- **Cursor:** merge [mcp.json](examples/cursor/mcp.json) into your MCP configuration; review tool approvals. [Official docs](https://cursor.com/docs/mcp).
+- **Codex CLI:** `codex mcp add acorn-global --url https://acornglobal.ai/_api/mcp`. Check with `codex mcp list`; alternatively merge the [TOML example](examples/codex/config.toml). [Official docs](https://developers.openai.com/learn/docs-mcp).
+- **OpenAI Responses API:** [MCP tool definition](examples/openai/responses-tool.json) limits tools to public catalogue, recommendations and buyer guidance, with approval required. This is a tool definition, not a complete API request. API model calls may incur charges; no calls were initiated. [Official docs](https://developers.openai.com/api/docs/guides/tools-connectors-mcp).
+
+FR : fusionnez uniquement l'entrée ACORN dans la configuration existante, sans écraser les autres serveurs. Les exemples sont documentés, pas installés chez des clients. Aucun secret n'est inclus. Les appels de modèles peuvent être facturés par leur fournisseur.
+
 ## Read-only examples / Exemples en lecture seule
 
 - Find a beginner-friendly AI kit costing at most 5 USD. Explain the actual included materials and language before showing any purchase link.
