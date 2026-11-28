@@ -33,6 +33,14 @@ FR : fusionnez uniquement l'entrée ACORN dans la configuration existante, sans 
 
 FR : ne remplacez pas vos configurations existantes. Examinez les approbations. Aucun appel de modèle facturable ni installation client n'a été effectué pendant cette publication.
 
+## Grok / xAI
+
+- API: merge the [remote MCP tool example](examples/grok/responses-tool.json) into the Responses API tools array. Only three public commerce tools are enabled. xAI does not support require_approval on this interface; no payment or write tools are exposed. Model tokens may incur charges. No API inference was executed.
+- Grok web: visit https://grok.com/connectors, select New Connector, then Custom, and enter https://acornglobal.ai/_api/mcp. Review the available public tools before enabling. No account installation has been verified.
+- FR : le connecteur ne crée ni commande ni paiement. Aucun secret ACORN requis pour la découverte publique. Le client décide séparément de tout achat.
+
+Official documentation: https://docs.x.ai/developers/tools/remote-mcp and https://docs.x.ai/grok/connectors
+
 ## Read-only examples / Exemples en lecture seule
 
 - Find a beginner-friendly AI kit costing at most 5 USD. Explain the actual included materials and language before showing any purchase link.
