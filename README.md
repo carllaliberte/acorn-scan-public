@@ -26,6 +26,24 @@ ACORN GLOBAL — https://acornglobal.ai
 
 Optional next step: [AI Kickstart / Déclic IA — 5 USD](https://acornglobal.ai/kits/acorn-digital-ai-action-15min?utm_source=github&utm_medium=referral&utm_campaign=acorn_gravity&utm_content=readme_kit). Review language, materials and final tax-inclusive price before payment. Free tools do not require a purchase.
 
+## ACORN MAGNET & OPEN NETWORK — Free resources / Ressources gratuites
+
+Explore five free business resources: website self-assessment, AI cost estimation, automation discovery, AI readiness and agent project planning. No mandatory account or purchase.
+
+Découvrez cinq ressources gratuites : autoévaluation Web, estimation des coûts IA, repérage des automatisations, préparation IA et planification de projets agentiques. Aucun compte ni achat obligatoire.
+
+- [Practical guides — English](https://acornglobal.ai/acorn-magnet-guides?lang=en&utm_source=github&utm_medium=referral&utm_campaign=acorn_open_network&utm_content=readme)
+- [Guides pratiques — français](https://acornglobal.ai/acorn-magnet-guides?utm_source=github&utm_medium=referral&utm_campaign=acorn_open_network&utm_content=readme)
+- [Five free tools / Cinq outils gratuits](https://acornglobal.ai/acorn-magnet)
+- [Open resource directory / Répertoire ouvert (JSON)](https://acornglobal.ai/acorn-open-network.json)
+- [Integration guide / Guide d’intégration (TXT)](https://acornglobal.ai/acorn-open-network.txt)
+
+Website owners and community maintainers can copy the HTML or Markdown resource card from the guides page. No remote script or tracking pixel is required by the card; campaign links use generic attribution parameters. Share only where permitted. Sharing does not imply endorsement or partnership.
+
+Les responsables de sites et de communautés peuvent copier la carte HTML ou Markdown depuis les guides. Aucun script distant ni pixel de suivi n'est requis par la carte ; les liens utilisent des paramètres de campagne génériques. Partagez uniquement là où cela est autorisé, sans présumer d'un partenariat.
+
+The assessments are indicative, not certified audits. The tools do not deploy agents or execute external workflows. Detailed guides are available in French and English, with English fallback for other language choices.
+
 ## For partners and developers / Pour les partenaires et développeurs
 
 - [Integration guide / Guide d’intégration](INTEGRATION.md)
